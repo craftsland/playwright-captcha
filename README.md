@@ -5,7 +5,11 @@
 
 A Python library that makes captcha solving simple and automated with Playwright and Playwright-based frameworks. Just a few lines of code, and you're ready to go!
 
-<i>(Need some help with <b>Automation</b>? You can  <a href="https://automation.techinz.dev">hire me</a> for custom development or consulting!)</i>
+<a href="https://undetectedlabs.com/solvers"><img width="100%" alt="Captcha solver prices from $0.10 per 1000 and stealth browser scores for the click solver, on undetectedlabs.com" src=".github/assets/undetectedlabs-banner.png" /></a>
+
+Not sure which captcha or anti-bot a site uses? Paste the URL into the free [Anti-bot Detector](https://undetectedlabs.com/tools/detector). Solver prices for each captcha type are compared at [undetectedlabs.com/solvers](https://undetectedlabs.com/solvers).
+
+<i>Need it built for you? [Custom scraping and automation](https://undetectedlabs.com/custom-scraping).</i>
 
 ---
 
@@ -241,6 +245,8 @@ Works with all standard Playwright browsers (Chrome, Firefox, Safari).
 
 ### Stealth Browsers
 For better success rates, especially with click-based solving:
+
+Scores for each of them against Cloudflare, DataDome, Akamai and other anti-bots are in the [stealth browser benchmark](https://undetectedlabs.com/benchmark).
 
 #### Patchright
 ```python

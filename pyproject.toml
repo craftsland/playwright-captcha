@@ -27,6 +27,8 @@ dev = [
 Homepage = "https://github.com/techinz/playwright-captcha"
 Repository = "https://github.com/techinz/playwright-captcha"
 Issues = "https://github.com/techinz/playwright-captcha/issues"
+"Captcha solver prices" = "https://undetectedlabs.com/solvers"
+"Stealth browser benchmark" = "https://undetectedlabs.com/benchmark"
 
 [tool.setuptools.packages.find]
 where = ["."]
